@@ -14,3 +14,7 @@ a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}a:foc
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 .pipeline-figure>a{display:block;background:#fff}
+
+/* Paper authors wrap without splitting individual names. */
+.paper-authors{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;padding:0;margin:22px auto 8px;font-size:18px;line-height:1.7}.paper-authors li{white-space:nowrap}.paper-authors a{color:var(--text)}.paper-authors strong{font-weight:700}.paper-authors sup{margin-left:2px}.paper-author-note{font-size:14px;color:var(--secondary);margin:0 0 14px}.paper-author-note a{color:inherit}
+@media(max-width:700px){.paper-authors{font-size:16px;gap:6px 18px;margin-top:18px}}
