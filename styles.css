@@ -10,3 +10,6 @@ main{min-height:calc(100vh - 190px)}
 .home-links{display:flex;gap:30px;padding:0 0 65px;flex-wrap:wrap}.project-list{padding-bottom:65px}.project{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;border-top:1px solid var(--line);padding:36px 0}.project h2{font-family:Georgia,serif;font-size:36px;font-weight:400;line-height:1.2;letter-spacing:-1px;margin:10px 0}.project p{margin:10px 0 20px;color:var(--muted);max-width:610px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:20px}.project-note{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding:20px 0 0}
 @media(max-width:700px){header{align-items:start;gap:20px;flex-wrap:wrap}nav{gap:20px;flex-wrap:wrap}.page-heading{padding:45px 0 30px}.page-heading p{font-size:16px}.project{grid-template-columns:1fr;gap:8px;padding:28px 0}.project h2{font-size:30px}.home-links{padding-bottom:45px}.hero .eyebrow{max-width:260px}}
 
+
+.profile-photo{display:block;width:min(100%,320px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:12px;margin:0 0 30px}.profile-column .eyebrow{display:block}
+@media(max-width:700px){.profile-photo{width:min(100%,280px);margin-bottom:24px}.profile-column{margin-bottom:20px}}
