@@ -1,12 +1,12 @@
-# Personal portfolio
+# Personal website
 
-A buildless, responsive portfolio starter, published with GitHub Pages.
+A buildless, responsive personal website, published with GitHub Pages.
 
 Website: https://aaaaaaaaaaaxi.github.io/
 
 ## Edit the page
 
-Edit `index.html` for the home page, `about.html` for the biography, and `portfolio.html` for project descriptions. The VolOpera case study is in `volopera.html`, with project imagery in `assets/volopera/`. Shared styling lives in `styles.css`; `volopera.css` styles the research project page. The top navigation switches between independent pages. No dependency installation or build command is required.
+Edit `index.html` for the home page, `about.html` for the biography, and `project.html` for project descriptions. The VolOpera case study is in `volopera.html`, with project imagery in `assets/volopera/`. Shared styling lives in `styles.css`; `volopera.css` styles the research project page. The top navigation switches between independent pages. No dependency installation or build command is required.
 
 Keep project images in an `assets/` directory and use relative paths such as `./assets/project-cover.jpg`. Only publish materials you intend to share publicly.
 
