@@ -11,5 +11,5 @@ main{min-height:calc(100vh - 190px)}
 @media(max-width:700px){header{align-items:start;gap:20px;flex-wrap:wrap}nav{gap:20px;flex-wrap:wrap}.page-heading{padding:45px 0 30px}.page-heading p{font-size:16px}.project{grid-template-columns:1fr;gap:8px;padding:28px 0}.project h2{font-size:30px}.home-links{padding-bottom:45px}.hero .eyebrow{max-width:260px}}
 
 
-.profile-photo{display:block;width:min(100%,320px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:12px;margin:0 0 30px}.profile-column .eyebrow{display:block}
-@media(max-width:700px){.profile-photo{width:min(100%,280px);margin-bottom:24px}.profile-column{margin-bottom:20px}}
+.profile-photo{display:block;width:min(80%,256px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:12px;margin:0 0 30px}.profile-column .eyebrow{display:block}
+@media(max-width:700px){.profile-photo{width:min(80%,224px);margin-bottom:24px}.profile-column{margin-bottom:20px}}
