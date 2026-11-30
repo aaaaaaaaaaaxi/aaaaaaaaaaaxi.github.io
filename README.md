@@ -6,7 +6,7 @@ Website: https://aaaaaaaaaaaxi.github.io/
 
 ## Edit the page
 
-Update `index.html` to change the heading, introduction, project section, and GitHub links. Replace the “In progress” panel with your actual project cards when ready. No dependency installation or build command is required.
+Edit `index.html` for the home page, `about.html` for the biography, and `portfolio.html` for project descriptions. Shared styling lives in `styles.css`. The top navigation switches between independent pages. No dependency installation or build command is required.
 
 Keep project images in an `assets/` directory and use relative paths such as `./assets/project-cover.jpg`. Only publish materials you intend to share publicly.
 
