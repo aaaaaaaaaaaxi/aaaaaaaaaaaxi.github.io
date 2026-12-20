@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { coast } from "./coast";
 import "./side-quest.css";
 
+const reviewImage = "/assets/side-quest/2026-year-in-review.png";
+
 const notes = [
   {
     category: "Anime",
@@ -57,6 +59,26 @@ export default function SideQuest() {
         role="img"
         aria-label="Pixel art of a black cat watching a train pass along the coast."
       />
+      <section className="quest-news" id="news" aria-labelledby="news-title">
+        <h2 id="news-title">News</h2>
+        <article>
+          <time className="mono" dateTime="2026-12-21">Dec 21, 2026</time>
+          <p>
+            I’m working on my <strong>2026 year in review</strong>. I tried
+            Figma for the layout this time, and I think it already looks so
+            much better than last year’s!
+          </p>
+          <a className="news-preview" href={reviewImage} target="_blank" rel="noopener">
+            <img
+              src={reviewImage}
+              width="635"
+              height="810"
+              alt="Figma draft of my 2026 year in review, arranged in four pastel columns by quarter"
+            />
+            <span>View full image ↗</span>
+          </a>
+        </article>
+      </section>
       <section className="quest-log">
         <h2>Quest log</h2>
         {notes.map(({ category, title, body, path }) => (
