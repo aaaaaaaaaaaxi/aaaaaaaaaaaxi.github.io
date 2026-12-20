@@ -3,6 +3,8 @@ import { coast } from "./coast";
 import "./side-quest.css";
 
 const reviewImage = "/assets/side-quest/2026-year-in-review.png";
+const guestImage = "/assets/side-quest/cp33-ann-guest.png";
+const cpspImage = "/assets/side-quest/cpsp-ann-guest.jpg";
 
 const notes = [
   {
@@ -74,6 +76,47 @@ export default function SideQuest() {
               width="635"
               height="810"
               alt="Figma draft of my 2026 year in review, arranged in four pastel columns by quarter"
+            />
+            <span>View full image ↗</span>
+          </a>
+        </article>
+        <article>
+          <time className="mono" dateTime="2026-12-16">Dec 16, 2026</time>
+          <p>
+            I’ll be contributing a <strong>guest illustration</strong> to
+            Ann’s new manga for{" "}
+            <a
+              href="https://www.allcpp.cn/allcpp/event/event.do?event=7454"
+              target="_blank"
+              rel="noopener"
+            >
+              <strong>COMICUP 33 (CP33)</strong>
+            </a>{" "}
+            in Shanghai!
+          </p>
+          <a className="news-preview guest-preview" href={guestImage} target="_blank" rel="noopener">
+            <img
+              src={guestImage}
+              width="633"
+              height="895"
+              alt="Black-and-white guest illustration for Ann’s manga showing two characters sharing a slice of cake"
+            />
+            <span>View full image ↗</span>
+          </a>
+        </article>
+        <article>
+          <time className="mono" dateTime="2025-10-06">Oct 6, 2025</time>
+          <p>
+            I’ll be contributing a <strong>guest illustration</strong> to
+            Ann’s new manga for <strong>CPSP</strong> in Shanghai!
+          </p>
+          <a className="news-preview guest-preview" href={cpspImage} target="_blank" rel="noopener">
+            <img
+              src={cpspImage}
+              width="3496"
+              height="4960"
+              loading="lazy"
+              alt="Black-and-white line drawing of two characters with halos, one winking and pointing toward the other"
             />
             <span>View full image ↗</span>
           </a>
