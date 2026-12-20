@@ -14,6 +14,7 @@ const pages = {
   index: Home,
   project: () => <Work />,
   about: lazy(() => import("./about")),
+  "side-quest": lazy(() => import("./SideQuest")),
   volopera: lazy(() => import("./volopera.jsx")),
   gaussian2asset: lazy(() => import("./gaussian2asset")),
   embgathering: lazy(() => import("./embgathering")),
@@ -21,7 +22,9 @@ const pages = {
 };
 const Page = pages[page] || Home;
 const email = "mailto:ntang745@connect.hkust-gz.edu.cn";
-const active = ["index", "about"].includes(page) ? page : "project";
+const active = ["index", "about", "side-quest"].includes(page)
+  ? page
+  : "project";
 function Home() {
   return (
     <>
@@ -73,6 +76,7 @@ function Site() {
             ["index", "Home"],
             ["project", "Projects"],
             ["about", "About"],
+            ["side-quest", "Side Quest"],
           ].map(([id, label]) => (
             <a
               key={id}
@@ -82,7 +86,6 @@ function Site() {
               {label}
             </a>
           ))}
-          <a href={email}>Email ↗</a>
         </nav>
       </header>
       <main
@@ -90,7 +93,13 @@ function Site() {
         className={
           page +
           " " +
-          (["index", "project", "about", "gaussian2asset"].includes(page)
+          ([
+            "index",
+            "project",
+            "about",
+            "gaussian2asset",
+            "side-quest",
+          ].includes(page)
             ? "shell"
             : "paper")
         }

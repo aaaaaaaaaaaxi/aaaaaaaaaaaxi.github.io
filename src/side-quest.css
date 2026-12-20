@@ -1,0 +1,143 @@
+.quest-head,
+.quest-modes {
+  display: flex;
+  align-items: center;
+}
+.quest-head {
+  justify-content: space-between;
+  align-items: end;
+  margin: 52px 0 32px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.quest-head h1 {
+  margin: 0;
+  line-height: 1.06;
+  font-size: clamp(52px, 7.2vw, 104px);
+  font-weight: 620;
+  letter-spacing: -0.077em;
+}
+.quest-head h1 span,
+.quest-log svg,
+.quest-log summary:hover,
+.quest-log details[open] summary {
+  color: var(--accent);
+}
+.quest-head p {
+  margin: 14px 0 0;
+  font-size: clamp(17px, 1.5vw, 22px);
+  letter-spacing: -0.025em;
+  color: var(--muted);
+}
+.quest-modes {
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 40px;
+}
+.quest-modes button {
+  padding: 8px 19px;
+  border-radius: 32px;
+  border: 0;
+  color: var(--muted);
+  background: none;
+  font:
+    550 14px "DM Sans Variable",
+    sans-serif;
+}
+.quest-modes button:hover {
+  color: var(--accent);
+}
+.quest-modes button[aria-pressed="true"] {
+  background: var(--accent);
+  color: white;
+}
+.coast {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  border-radius: 16px;
+}
+.quest-log {
+  margin: 42px 0 72px;
+  --offset: calc(60px + 17%);
+}
+.quest-log h2 {
+  font-size: clamp(26px, 2.5vw, 38px);
+  letter-spacing: -0.055em;
+  margin: 0 0 18px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+.quest-log details {
+  border-top: 1px solid var(--line);
+}
+.quest-log summary {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 60px 17% 1fr 32px;
+  cursor: pointer;
+  list-style: none;
+  padding: 22px 0;
+}
+.quest-log summary::-webkit-details-marker {
+  display: none;
+}
+.quest-log strong {
+  font-weight: 550;
+  letter-spacing: -0.03em;
+  font-size: clamp(19px, 1.7vw, 25px);
+}
+.quest-log .expand {
+  font-size: 30px;
+  text-align: center;
+  line-height: 1;
+  transition: transform 0.2s;
+}
+.quest-log details[open] .expand {
+  transform: rotate(45deg);
+}
+.quest-log p {
+  font-size: 18px;
+  max-width: 60ch;
+  margin: 0 0 28px var(--offset);
+  color: var(--muted);
+}
+@media (max-width: 730px) {
+  .quest-head {
+    margin: 32px 0 20px;
+  }
+  .quest-head p {
+    margin-top: 10px;
+  }
+  .quest-modes button {
+    padding: 6px 17px;
+  }
+  .coast {
+    aspect-ratio: 1.6;
+    object-fit: cover;
+    object-position: 78% center;
+    border-radius: 10px;
+  }
+  .quest-log {
+    margin: 30px 0 48px;
+    --offset: 40px;
+  }
+  .quest-log summary {
+    grid-template-columns: 40px 1fr 28px;
+    padding: 17px 0;
+  }
+  .quest-log svg {
+    grid-row: 1/3;
+  }
+  .quest-log strong {
+    grid-column: 2;
+  }
+  .quest-log .expand {
+    grid-column: 3;
+    grid-row: 1/3;
+  }
+  .quest-log p {
+    font-size: 16px;
+  }
+}

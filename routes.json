@@ -7,6 +7,10 @@
     "title": "About Me | Ning Tang",
     "description": "Ning Tang is an MPhil student in Computational Media and Arts at HKUST(GZ), supervised by Dr. Zeyu Wang at CIS Lab, and a former AIGC algorithm intern at MIGUO AI."
   },
+  "/side-quest/": {
+    "title": "Side Quest | Ning Tang",
+    "description": "Ning Tang’s corner for anime, manga and games."
+  },
   "/project/": {
     "title": "Project | Ning Tang",
     "description": "Selected projects by Ning Tang: Gaussian2Asset, VolOpera, Pingyao historical costume reconstruction, EmbGathering, and Ink Rhythm."
