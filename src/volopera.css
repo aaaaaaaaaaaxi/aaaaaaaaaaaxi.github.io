@@ -126,7 +126,7 @@
   scroll-snap-type: x mandatory;
   overscroll-behavior-x: contain;
   scrollbar-width: thin;
-  scrollbar-color: #b1b8a4 transparent;
+  scrollbar-color: var(--muted) transparent;
   cursor: grab;
   user-select: none;
   -webkit-user-select: none;

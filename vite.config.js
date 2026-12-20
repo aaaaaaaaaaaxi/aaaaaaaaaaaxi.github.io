@@ -1,6 +1,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import { cpSync, copyFileSync } from "node:fs";
+import { cpSync } from "node:fs";
 import routes from "./routes.json";
 
 const redirects = {
@@ -22,7 +22,7 @@ function shell(path, script, styles = []) {
 <meta name="theme-color" content="#fafaf8">
 <title>${title}</title>
 <link rel="canonical" href="https://aaaaaaaaaaaxi.github.io${path}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 ${styles.map((file) => '<link rel="stylesheet" href="/' + file + '">').join("\n")}
 </head><body>
 <script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',${JSON.stringify(path)}+location.search+location.hash)</script>
@@ -98,7 +98,6 @@ export default defineConfig({
       },
       writeBundle({ dir }) {
         cpSync("assets", dir + "/assets", { recursive: true });
-        copyFileSync("favicon.svg", dir + "/favicon.svg");
       },
     },
   ],
