@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Gaussian2Asset",
+    "status": "2026 — Ongoing",
+    "url": "/gaussian2asset/",
+    "summary": "Extracting reusable objects from a room captured with 3D Gaussian splatting. Explore five of the 202 candidate instances and see how blurry boundaries and missing surfaces affect the next step toward articulated meshes.",
+    "tags": ["3DGS", "SAM", "SAGA", "Instance segmentation"]
+  },
+  {
+    "title": "VolOpera",
+    "status": "2026 — Ongoing",
+    "url": "/volopera/",
+    "summary": "A VR application for Huangmei Opera. It reconstructs a costumed performance from 32-view recordings and uses a separate SMPL-X-driven Gaussian avatar to answer questions and demonstrate movements. The system is integrated into Unity, with 41 motion sequences and Qwen + RAG dialogue.",
+    "tags": ["3DGS / 4DGS", "SMPL-X", "Unity", "Qwen + RAG"]
+  },
+  {
+    "title": "Pingyao Historical Costume Reconstruction",
+    "status": "2026 — Ongoing",
+    "url": null,
+    "summary": "Historical imagery is used to reconstruct a character’s face, clothing, and accessories with MetaHuman and Blender. The resulting character can be viewed from different angles in a web-based 3D viewer.",
+    "tags": ["MetaHuman", "Unreal Engine 5", "Blender", "Web 3D"]
+  },
+  {
+    "title": "EmbGathering",
+    "status": "JOCCH 2026",
+    "url": "/embgathering/",
+    "summary": "A VR application with eight historical literati gathering scenes and four historical characters. It includes calligraphy and Go activities, along with character dialogue and animation using ConvAI.",
+    "tags": ["VR interaction", "Unity", "Blender", "ConvAI"]
+  },
+  {
+    "title": "Ink Rhythm",
+    "status": "VINCI 2026 · Honorable Mention Award",
+    "url": "/inkrhythm/",
+    "summary": "A calligraphy and dance prototype with three modules: a RAG-based Zhang Xu avatar, hand-tracked ink stroke generation, and body-driven cursive character animation. Participants can draw through movement or animate characters using recorded dance motions.",
+    "tags": ["MediaPipe", "RAG", "Gaussian avatar", "Character animation"]
+  }
+]

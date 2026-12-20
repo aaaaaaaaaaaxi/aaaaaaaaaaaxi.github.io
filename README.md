@@ -1,21 +1,21 @@
-# Personal website
+# Ning Tang's portfolio
 
-A buildless, responsive personal website, published with GitHub Pages.
+A React and Vite multi-page site for [aaaaaaaaaaaxi.github.io](https://aaaaaaaaaaaxi.github.io/).
 
-Website: https://aaaaaaaaaaaxi.github.io/
+## Local development
 
-## Edit the page
+Use Node 22.12+ and npm. Run `npm ci`, then `npm run dev`. Open the URL printed by Vite.
+Run `npm run build` and `npm run preview` to check the production files in `dist/`.
 
-Edit `index.html` for the home page, `about.html` for the biography, and `project.html` for project descriptions. The Gaussian2Asset case study uses `gaussian2asset.html`, `gaussian2asset.css`, `gaussian2asset.js` and a five-instance sample in `assets/gaussian2asset/`. The VolOpera case study is in `volopera.html`, with project imagery in `assets/volopera/`. Shared styling lives in `styles.css`; `volopera.css` styles the research project pages. The EmbGathering page is in `embgathering.html`, with assets in `assets/embgathering/`. The top navigation switches between independent pages. No dependency installation or build command is required.
+## Editing
 
-Keep project images in an `assets/` directory and use relative paths such as `./assets/project-cover.jpg`. Only publish materials you intend to share publicly.
+- Clean routes and metadata live in `routes.json`. Vite generates directory indexes during the build. Old bookmarks redirect via the Pages fallback. Shared navigation and the homepage live in `src/main.jsx`.
+- Edit project descriptions in `src/projects.json` and covers in `src/Work.jsx`. The first two linked projects appear on the homepage.
+- Each case study has its own JSX file. Gaussian2Asset uses `Explorer.jsx`. VolOpera reads `motions.json`. Ink Rhythm loads the vendor renderer on demand.
+- Keep image, model and vendor files in `assets/`. The build copies this tree with stable paths. Keep third-party license files with the renderer.
+- The homepage point clouds are procedural illustrations. Drag horizontally or use the arrow keys to rotate them.
 
-## Preview
+## GitHub Pages
 
-Run `python -m http.server 8000` from this directory, then open http://localhost:8000.
-
-## Publish updates
-
-Commit and push changes to `main`. GitHub Pages is configured to publish from the root of `main`; deployment progress appears in the repository’s Actions tab.
-
-The local `output/` directory is ignored and is not part of the website.
+Deployment uses GitHub Actions as the Pages source.
+The workflow in `.github/workflows/pages.yml` builds on pushes to main or manual dispatch, then publishes only `dist/`.

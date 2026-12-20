@@ -1,0 +1,30 @@
+{
+  "/": {
+    "title": "Ning Tang",
+    "description": "Ning Tang, a master’s student in Computational Media and Arts at HKUST(GZ)."
+  },
+  "/about/": {
+    "title": "About Me | Ning Tang",
+    "description": "Ning Tang is an MPhil student in Computational Media and Arts at HKUST(GZ), supervised by Dr. Zeyu Wang at CIS Lab, and a former AIGC algorithm intern at MIGUO AI."
+  },
+  "/project/": {
+    "title": "Project | Ning Tang",
+    "description": "Selected projects by Ning Tang: Gaussian2Asset, VolOpera, Pingyao historical costume reconstruction, EmbGathering, and Ink Rhythm."
+  },
+  "/gaussian2asset/": {
+    "title": "Gaussian2Asset | Ning Tang",
+    "description": "Explore five objects extracted from a Gaussian room scene and the next steps toward articulated meshes."
+  },
+  "/volopera/": {
+    "title": "VolOpera | Ning Tang",
+    "description": "VolOpera combines volumetric Huangmei Opera, a reconstructed historic stage, and an interactive Gaussian avatar for cultural dialogue and movement demonstrations."
+  },
+  "/embgathering/": {
+    "title": "EmbGathering | Ning Tang",
+    "description": "EmbGathering: a VR system with eight historical literati gathering scenes, embodied activities, and four knowledge-driven conversational agents."
+  },
+  "/inkrhythm/": {
+    "title": "Ink Rhythm | Ning Tang",
+    "description": "Ink Rhythm connects Chinese cursive calligraphy and dance through a Zhang Xu digital avatar, motion-to-stroke generation, and pose-driven character animation."
+  }
+}

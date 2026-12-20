@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Orchid Fingers",
+    "category": "Hand gesture",
+    "src": "/assets/volopera/orchid-fingers.webp",
+    "width": 344
+  },
+  {
+    "name": "Open Palms",
+    "category": "Hand gesture",
+    "src": "/assets/volopera/open-palms.webp",
+    "width": 385
+  },
+  {
+    "name": "Cloud Hands",
+    "category": "Hand gesture",
+    "src": "/assets/volopera/cloud-hands.webp",
+    "width": 477
+  },
+  {
+    "name": "Praise Gesture",
+    "category": "Hand gesture",
+    "src": "/assets/volopera/praise-gesture.webp",
+    "width": 260
+  },
+  {
+    "name": "Opening a Door",
+    "category": "Movement",
+    "src": "/assets/volopera/opening-door.webp",
+    "width": 443
+  },
+  {
+    "name": "Picking a Flower",
+    "category": "Movement",
+    "src": "/assets/volopera/picking-flower.webp",
+    "width": 513
+  },
+  {
+    "name": "Grooming",
+    "category": "Movement",
+    "src": "/assets/volopera/grooming.webp",
+    "width": 293
+  },
+  {
+    "name": "Cloud Step",
+    "category": "Stage step",
+    "src": "/assets/volopera/cloud-step.webp",
+    "width": 504
+  },
+  {
+    "name": "Cuo Step",
+    "category": "Stage step",
+    "src": "/assets/volopera/cuo-step.webp",
+    "width": 430
+  },
+  {
+    "name": "Circular Walk",
+    "category": "Stage step",
+    "src": "/assets/volopera/circular-walk.webp",
+    "width": 313
+  },
+  {
+    "name": "Qingyi Gait",
+    "category": "Stage step",
+    "src": "/assets/volopera/qingyi-gait.webp",
+    "width": 336
+  },
+  {
+    "name": "Who Expected to Top the Imperial Examination",
+    "category": "Excerpt movement",
+    "src": "/assets/volopera/lyric-imperial-exam.webp",
+    "width": 422
+  },
+  {
+    "name": "I Once Rode Through the Imperial Street",
+    "category": "Excerpt movement",
+    "src": "/assets/volopera/lyric-riding-through-street.webp",
+    "width": 312
+  },
+  {
+    "name": "Fresh Palace Flowers Adorn the Hat",
+    "category": "Excerpt movement",
+    "src": "/assets/volopera/lyric-palace-flower.webp",
+    "width": 343
+  },
+  {
+    "name": "A Beauty Beneath the Official Hat",
+    "category": "Excerpt movement",
+    "src": "/assets/volopera/lyric-official-hat.webp",
+    "width": 351
+  },
+  {
+    "name": "A Loving Couple Under the Full Moon",
+    "category": "Excerpt movement",
+    "src": "/assets/volopera/lyric-husband-wife.webp",
+    "width": 299
+  }
+]
